@@ -1,0 +1,35 @@
+// Narration: locked script. [id, text, start time in bars (1 bar = 3 s)]
+(function () {
+  const L = [
+    ['a1', 'In a village tucked between two green hills, mornings always came softly.', 4.2],
+    ['b1', 'And for a boy named Arlo, they came with a very wet nose.', 7.25],
+    ['b2', 'Good morning, Biscuit.', 10.0],
+    ['c1', 'Nana was baking her autumn pie. But the fruit bowl was empty.', 11.2],
+    ['c2', 'So she gave Arlo her old basket, and a list of four good things.', 13.1],
+    ['c3', 'Apples.', 15.25], ['c4', 'Blackberries.', 15.75], ['c5', 'Plums.', 16.25], ['c6', 'And one golden pear, from the top of Windy Hill.', 16.75],
+    ['d1', 'Off they went, down the lane, past the baker, and past the ducks, who never hurry.', 18.5],
+    ['d2', 'Biscuit said hello to everybody. Twice.', 22.6],
+    ['e1', 'First, the apples.', 26.4],
+    ['e2', 'But the best ones are always just out of reach.', 28.0],
+    ['e3', 'Luckily, Biscuit had an idea.', 30.2],
+    ['f1', 'The blackberries were hiding in the hedge, sweet and dark, and warm from the sun.', 35.3],
+    ['f2', 'And somebody small had found them first.', 38.2],
+    ['f3', 'So Arlo left the lowest branch alone. There was plenty for everyone.', 40.1],
+    ['g1', 'At the stream, the stepping stones were slippery.', 43.3],
+    ['g2', 'And the plums? The plums had already gone for a swim.', 46.1],
+    ['g3', 'Biscuit brought back every single one. And most of the river, too.', 49.5],
+    ['h1', 'Then the sky turned grey, and the rain came whispering down.', 52.3],
+    ['h2', 'So they sat beneath an old oak tree, and listened. There was nowhere else to be.', 54.4],
+    ['i1', 'And there, at the top of Windy Hill, stood the pear tree. With one golden pear.', 58.5],
+    ['i2', 'Arlo reached. And then, he heard it.', 61.5],
+    ['i3', 'A mother bird, and three hungry little beaks.', 63.4],
+    ['i4', 'Some things, he decided, are sweeter when you leave them.', 65.2],
+    ['j1', 'They walked home with three fruits, not four, while the sun folded itself away.', 67.5],
+    ['j2', 'And Arlo worried, just a little.', 70.3],
+    ['k1', 'But Nana only smiled. You brought home the best part, she said.', 72.2],
+    ['k2', 'And then, tap, tap, tap.', 74.1],
+    ['k3', 'Somehow, there were four after all.', 76.2],
+    ['k4', 'Good night, Arlo. Good night, Biscuit.', 77.8],
+  ].map(([id, text, bar]) => ({ id, text, at: bar * 3, voice: 'af_heart', rate: 150 }));
+  if (typeof module !== 'undefined') module.exports = L; else globalThis.LINES = L;
+})();
