@@ -1,11 +1,11 @@
-# Arlo & Biscuit: animation kit
+# Arlo & Biscuit
 
-A reusable, code-only 2D animation kit. Every picture is drawn on a canvas and every sound is synthesized in JavaScript.
+A cozy 4-minute animated film made of code, and the kit behind it. Every picture is drawn on a canvas and every sound is synthesized in JavaScript; the narrator is the offline Kokoro voice.
 
 ![Arlo & Biscuit sets](arlo-biscuit-kit/sets.jpg)
 
-| Kit | Look | Inside |
-|---|---|---|
-| [arlo-biscuit-kit](arlo-biscuit-kit/API.md) | Painterly storybook, cozy autumn village | Boy, dog, grandmother, baker, small animals; 14 locations; fruit, cottages and trees; flute and foley |
+- **[film/](film)**: the complete film project with its engine. Rebuild it with [REBUILD.md](REBUILD.md).
+- **[arlo-biscuit-kit/](arlo-biscuit-kit/API.md)**: the reusable characters, 14 locations, props and sounds for new films.
+- **[PROMPTS.md](PROMPTS.md)**: the prompt, brief, shot list and build order.
 
-Start with `arlo-biscuit-kit/API.md`. The kit runs on the Claude Animation Studio engine (MIT, by Afaq Rashid), which is not included here.
+The engine is Claude Animation Studio (MIT, by Afaq Rashid), with one changed file. See `film/engine/LICENSE` and `film/engine/fonts/` for the third-party licenses.

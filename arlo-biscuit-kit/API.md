@@ -1,6 +1,6 @@
 # Arlo & Biscuit kit: read this, not the source
 
-Cozy painterly village, from `projects/berry-hill-morning` (Animation Studio, 1920×1080, 24 fps). `sets.jpg` shows every set.
+Cozy painterly village, from `film/` (Animation Studio, 1920×1080, 24 fps). `sets.jpg` shows every set.
 Open a `.js` file only to change it, and then only the lines you need (Grep, then Read with offset).
 
 ## New film
