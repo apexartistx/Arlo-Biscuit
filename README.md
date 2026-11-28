@@ -4,7 +4,7 @@ A cozy 4-minute animated film made of code, and the kit behind it. Every picture
 
 ## Watch the film
 
-[Download Arlo & Biscuit (4 minutes, 1080p MP4)](https://github.com/apexartistx/Arlo-Biscuit/releases/download/film-example/Arlo-and-Biscuit.mp4). This is the original full-resolution render with its soundtrack and narration.
+[Watch Arlo & Biscuit](https://apexartistx.github.io/Arlo-Biscuit/), a four-minute film with its soundtrack and narration.
 
 ![Arlo & Biscuit sets](arlo-biscuit-kit/sets.jpg)
 
